@@ -1,0 +1,6 @@
+{
+  "name": "BussuDjuntu",
+  "description": "Rede social moderna, inteligente e multiplataforma do ecossistema Bussu, criada para conectar a Guiné-Bissau e o mundo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
